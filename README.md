@@ -1,179 +1,125 @@
-<div align="center">
+# Hey 👋, I'm Omar Lokma
 
-<img src="./banner.svg" width="100%" alt="Omar Lokma Banner"/>
-
-<br/>
-
-# 👋 Hi, I'm Omar Lokma
-
-### Software Engineer
-
-<br/>
-
-<a href="https://github.com/Omarlokma">
-  <img src="https://img.shields.io/github/followers/Omarlokma?style=for-the-badge&logo=github&label=Followers" />
-</a>
-<a href="https://github.com/Omarlokma">
-  <img src="https://img.shields.io/github/stars/Omarlokma?style=for-the-badge&logo=github&label=Stars" />
-</a>
-<a href="mailto:lokmax2@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-181717?style=for-the-badge&logo=gmail" />
-</a>
-
-</div>
-
-<br/>
-
----
-
-## ⚡ About Me
-
-I'm a **Frontend Developer** and Computer Science student passionate about building clean, responsive, and maintainable web applications.
-
-I enjoy turning ideas into polished interfaces while focusing on **component architecture, API integration, responsive design, and user experience**.
-
-```text
-Frontend Development
-        │
-        ├── React.js
-        ├── JavaScript / TypeScript
-        ├── Responsive UI
-        └── REST API Integration
-        │
-        ▼
-Full-Stack Development
-        │
-        ├── Node.js
-        ├── Express
-        ├── Docker
-        └── AWS
-```
-
-### Currently
-- ⚛️ Building applications with **React & TypeScript**
-- 🔌 Working with **REST APIs and backend integration**
-- 🐳 Learning **Docker & deployment**
-- ☁️ Exploring **AWS & Cloud fundamentals**
-- 🧠 Improving my **System Design & Software Architecture**
-- 🤝 Enjoying collaborative software development
-
----
-
-## 🛠️ Tech Arsenal
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="30px" />
+  <b>Software Engineer | Computer Science Student</b>
 </p>
 
-### Backend & Programming
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,cpp" />
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </p>
 
-### Tools & Cloud
+## 📌 About Me
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode" />
+-  Computer Science Student at Tanta University.
+-  Software Engineer passionate about building modern, scalable web applications.
+-  Experienced in developing responsive web applications using React.js and Next.js.
+-  Interested in software architecture, problem-solving, and writing clean, maintainable code.
+-  AWS Certified Cloud Practitioner.
+-  Always learning and exploring new technologies to improve my engineering skills.
+
+<p align="center">
+  <img
+    src="./assets/loading-bar.png"
+    alt="Always Learning and Building"
+    width="75%"
+  />
+</p>
+## 📊 GitHub Stats & Trophies
+
+<p align="center">
+  <img
+
+  <img
+    src="https://streak-stats.demolab.com/?user=omarlokma&theme=tokyonight&hide_border=true"
+    height="165"
+  />
 </p>
 
----
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=omarlokma&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
 
-## 📊 GitHub Analytics
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarlokma&theme=tokyo-night&hide_border=true"
+    width="100%"
+  />
+</p>
 
-<div align="center">
+## 🛠️ Languages & Technologies
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Omarlokma&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true" />
+### 💻 Programming Languages
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omarlokma&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+</p>
 
-</div>
+### 🎨 Frontend Development
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux" />
+</p>
 
-<div align="center">
+### 🔌 APIs & Data Management
 
-<img src="https://streak-stats.demolab.com?user=Omarlokma&theme=github-dark-blue&hide_border=true" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,postman" />
+</p>
 
-</div>
+### ☁️ Cloud & Operating Systems
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,windows" />
+</p>
 
-## 🐍 Contribution Activity
+### ⚙️ Tools & Development Environment
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,npm" />
+</p>
 
-<img src="https://raw.githubusercontent.com/Omarlokma/Omarlokma/output/snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+## 📚 Core Concepts
 
-</div>
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- SOLID Principles & Design Patterns
+- Responsive Web Design
+- RESTful APIs
+- Software Engineering Fundamentals
+- Git & Version Control
 
----
+## 🚀 Featured Projects
 
----
+Check out my repositories to explore some of the projects I've worked on.
 
-## 🧠 Currently Learning
+<p align="center">
+  <a href="https://github.com/omarlokma?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-<div align="center">
+## 🤝 Connect With Me
 
-```text
-React & TypeScript
-        ↓
-Node.js & Express
-        ↓
-REST APIs & Backend Integration
-        ↓
-Docker & Deployment
-        ↓
-AWS Cloud
-        ↓
-System Design
-```
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-lokma" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+  </a>
+  <a href="mailto:omar.n.lokma@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" />
+  </a>
+  <a href="https://github.com/omarlokma" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
+  </a>
+</p>
 
-</div>
+<p align="center">
+  <b>Building, Learning, and Growing Every Day 🚀</b>
+</p>
 
----
-
-## 🎯 Engineering Focus
-
-| Area | Focus |
-|---|---|
-| 🎨 Frontend | React, TypeScript, Responsive UI |
-| 🧩 Architecture | Components, Clean Code, Design Patterns |
-| 🔌 Integration | REST APIs, Backend Integration |
-| ☁️ Cloud | AWS Fundamentals |
-| 🐳 DevOps | Docker & Deployment |
-| 🧠 Computer Science | OOP, DSA, System Design |
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Omarlokma">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/omar-lokma">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:lokmax2@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Omarlokma&label=Profile%20Views&style=for-the-badge" />
-
-<br/><br/>
-
-### Building thoughtful interfaces, one component at a time. 🚀
-
-</div>
+<p align="center">
+  <sub>Omar Lokma</sub>
+</p>
