@@ -10,7 +10,7 @@
 </p> -->
 
 <p align="center>
-   <video src="assets/video.mp4"></video>
+   <video src="assets/video.mp4" width="320" height="240" controls></video>
 </p>
 
 ## 📌 About Me
