@@ -5,12 +5,8 @@
   <b>Software Engineer | Computer Science Student</b>
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-</p> -->
-
-<p align="center>
-   <video src="assets/video.mp4"></video>
 </p>
 
 ## 📌 About Me
