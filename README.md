@@ -18,13 +18,13 @@
 -  AWS Certified Cloud Practitioner.
 -  Always learning and exploring new technologies to improve my engineering skills.
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="./assets/loading-bar.png"
     alt="Always Learning and Building"
     width="75%"
   />
-</p>
+</p> -->
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
