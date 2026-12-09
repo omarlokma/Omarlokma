@@ -67,7 +67,7 @@
 ### 🔌 APIs & Data Management
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,postman" />
+  <img src="https://skillicons.dev/icons?i=mysql,postman" />
 </p>
 
 ### ☁️ Cloud & Operating Systems
