@@ -17,7 +17,6 @@
 -  Interested in software architecture, problem-solving, and writing clean, maintainable code.
 -  AWS Certified Cloud Practitioner.
 -  Always learning and exploring new technologies to improve my engineering skills.
-
 <!-- <p align="center">
   <img
     src="./assets/loading-bar.png"
